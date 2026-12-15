@@ -5,9 +5,7 @@
 # Upgrade:
 #   brew upgrade --cask m-moravcik/viberes/viberes-app
 #
-# The release ZIP is ad-hoc signed (no Apple Developer account). Cask
-# strips the quarantine attribute on install so Gatekeeper doesn't block
-# the first launch.
+# Requires macOS 26 (Tahoe), same as the app and the viberes formula.
 cask "viberes-app" do
   version "0.14.0"
   sha256 "c796f3ecad97d99fb2ec4f73bf5b72b4049ee79eb01bac9bb3b77da971e52030"
@@ -21,6 +19,8 @@ cask "viberes-app" do
     url :url
     strategy :github_latest
   end
+
+  depends_on macos: :tahoe
 
   app "VibeRes.app"
 
