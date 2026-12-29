@@ -8,7 +8,7 @@
 # Requires macOS 15 (Sequoia) or later, same as the app.
 cask "viberes-app" do
   version "1.0.0"
-  sha256 "983381626aa491ccc56bd114adf78ab344a87e7bf1a64171972c8b784ea65600"
+  sha256 "8cf77dd173dca76aa912e093c7e00ad1921d5fe27194266c0ce63951d6068e74"
 
   url "https://github.com/m-moravcik/VibeRes/releases/download/v#{version}/VibeRes-#{version}.zip"
   name "VibeRes"
