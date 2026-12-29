@@ -7,8 +7,8 @@
 #
 # Requires macOS 26 (Tahoe), same as the app and the viberes formula.
 cask "viberes-app" do
-  version "0.14.0"
-  sha256 "c796f3ecad97d99fb2ec4f73bf5b72b4049ee79eb01bac9bb3b77da971e52030"
+  version "1.0.0"
+  sha256 "983381626aa491ccc56bd114adf78ab344a87e7bf1a64171972c8b784ea65600"
 
   url "https://github.com/m-moravcik/VibeRes/releases/download/v#{version}/VibeRes-#{version}.zip"
   name "VibeRes"
