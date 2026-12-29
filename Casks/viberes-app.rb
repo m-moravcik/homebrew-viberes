@@ -5,7 +5,7 @@
 # Upgrade:
 #   brew upgrade --cask m-moravcik/viberes/viberes-app
 #
-# Requires macOS 26 (Tahoe), same as the app and the viberes formula.
+# Requires macOS 15 (Sequoia) or later, same as the app.
 cask "viberes-app" do
   version "1.0.0"
   sha256 "983381626aa491ccc56bd114adf78ab344a87e7bf1a64171972c8b784ea65600"
@@ -20,7 +20,7 @@ cask "viberes-app" do
     strategy :github_latest
   end
 
-  depends_on macos: :tahoe
+  depends_on macos: :sequoia
 
   app "VibeRes.app"
 

@@ -17,6 +17,8 @@ class Viberes < Formula
 
   depends_on xcode: ["26.0", :build]
   depends_on "xcodegen" => :build
+  # Stays above the app's macOS 15 minimum: the source build has not been tried
+  # with Xcode 26.3, the newest Xcode that runs on macOS 15.
   depends_on macos: :tahoe
 
   def install
